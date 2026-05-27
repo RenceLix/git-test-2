@@ -3,20 +3,64 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>git remote</title>
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>git remote</h1>
-    <p>git remote is a command used to manage the set of remote repositories that are connected to your local repository. It allows you to add, remove, and list remote repositories, as well as fetch and push changes to those repositories.</p>
-    <h2>Common git remote commands:</h2>
-    <ul>
-        <li><code>git remote add [name] [url]</code>: Adds a new remote repository with the specified name and URL.</li>
-        <li><code>git remote remove [name]</code>: Removes the specified remote repository.</li>
-        <li><code>git remote -v</code>: Lists all the remote repositories along with their URLs.</li>
-        <li><code>git fetch [remote]</code>: Fetches changes from the specified remote repository.</li>
-        <li><code>git push [remote] [branch]</code>: Pushes changes to the specified branch on the remote repository.</li>
-    </ul>
-    <h2>Example usage:</h2>
-    <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolores deleniti doloribus molestias.</p>
+
+    <header id="navbar">
+        <div class="logo">MyPortfolio</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Hi, I'm <span class="highlight">Your Name</span></h1>
+            <p class="typing-text">I am a Web Developer & Designer.</p>
+            <a href="#projects" class="btn">View My Work</a>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>I am a passionate developer who loves building functional and beautiful websites. I specialize in HTML, CSS, JavaScript, and modern web frameworks.</p>
+    </section>
+
+    <section id="projects" class="bg-light">
+        <h2>My Projects</h2>
+        <div class="project-grid">
+            <div class="card">
+                <h3>Project One</h3>
+                <p>A simple e-commerce landing page built with HTML and CSS.</p>
+            </div>
+            <div class="card">
+                <h3>Project Two</h3>
+                <p>A weather application using a public API and JavaScript.</p>
+            </div>
+            <div class="card">
+                <h3>Project Three</h3>
+                <p>A personal task management tool built with React.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Let's Connect</h2>
+        <p>Email: <a href="mailto:hello@example.com">hello@example.com</a></p>
+        <p>GitHub: <a href="#">github.com/yourusername</a></p>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Your Name. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
