@@ -13,7 +13,7 @@ window.addEventListener('scroll', () => {
 
 // 2. Simple Typing Effect for the Hero Section
 const textElement = document.querySelector('.typing-text');
-const textArray = ["I am a Web Developer.", "I am a UI/UX Designer.", "I build amazing websites."];
+const textArray = ["I am a Web Developer.", "I build amazing websites."];
 let arrayIndex = 0;
 let charIndex = 0;
 let isDeleting = false;
